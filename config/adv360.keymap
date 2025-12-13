@@ -64,10 +64,10 @@
         layer_3 {
             bindings = <
 &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5  &kp NUMBER_6                                                 &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp TAB       &kp Q         &kp W         &kp E         &kp R   &kp T                                                        &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp CAPS      &kp A         &kp S         &kp D         &kp F   &kp G           &kp LEFT_ALT  &to 0          &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp H         &kp Z         &kp X         &kp C         &kp V                                 &kp LCTRL      &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp Y         &kp N         &kp M         &kp B                 &kp LEFT_SHIFT  &kp SPACE     &kp F          &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
+&trans  &kp CAPSLOCK  &kp Q         &kp W         &kp E         &kp R   &kp T                                                        &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp TAB       &kp A         &kp S         &kp D         &kp F   &kp G           &kp V      &kp LEFT_ALT      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp H         &kp Z         &kp X         &kp C         &kp V                              &kp LCTRL         &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&to 0   &kp Y         &kp N         &kp M         &kp B                 &kp LEFT_SHIFT  &kp SPACE  &kp F             &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
